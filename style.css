@@ -1,0 +1,79 @@
+body{
+font-family:inherit;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	height:100vh;
+	background:#FF9A9E;
+}
+
+.container{
+	display:flex;
+	gap:50px;
+	align-items:center;
+
+}
+
+.card{
+	width:260px;
+	background:#FCE4EC;
+	border-radius:20px;
+	overflow:hidden;
+	box-shadow:0 50px 50px rgb(0, 0, 0, 0.1);
+	text-align:center;
+	padding-bottom:10px;
+
+}
+
+.banner{
+	height:100px;
+	background:#764ba2;
+}
+
+.avatar{
+	width:80px;
+	height:80px;
+	background:#4facfe;
+	border:5px solid white;
+	border-radius:50%;
+	margin:-40px auto 10px;
+}
+
+.controls{
+	display: flex;
+	flex-direction:column;
+	gap:30px;
+
+}
+
+input{
+	padding:10px;
+	border-radius:8px;
+	border: 3px solid #ccc;
+
+
+}
+
+body.dark-mode{
+	background:#4F729E;
+	color:white;
+}
+
+body.dark-mode .card{
+	background-color:#3F618C;
+
+}
+
+body.dark-mode .banner{
+	background:#243F61; 
+}
+
+body.dark-mode .avatar{
+	background:#041E3D;
+ }
+
+body{
+	font-family:sans-serif;
+	input, select, button{
+		font-family:align-items;
+	}
